@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
-  "notes": "Tailscale本人確認によるパスワード不要の個人招待。既存アカウントを連携し、利用者ごとのデータ分離を維持。追加モデル選択、他AI用プロンプト作成、回答コピーと改善メモを追加。",
+  "version": "0.10.0",
+  "notes": "回答・ワークからPDF、Excel、Word、CSV、ZIP、HTML、グラフの実ファイル生成。CSV統計と添付検索強化、公開HTTPS資料とWikipedia検索、画像対応Ollama解析、ローカルStable Diffusion画像生成API連携。画像・PDF機能は導入環境に依存。",
   "sha256": {
-    "nexus.py": "65fd9be62d931bfcac96274546e05fe42ed40da1da6a54342940aa86f37d1a46",
-    "index.html": "ad5749646ffe662a84c7dad2f9ebe4d0c2efc522eee0b000a3b4a0b40253d3ce"
+    "nexus.py": "5be497ade32c496b7eb6b3979adb0e3d7269982385d11590deda8e4b68a536cd",
+    "index.html": "ca04326dc25f74bcfcc6db60c79635fedd3797d76dac824d6695c89465446d9a"
   }
 }
