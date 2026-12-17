@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0",
+  "notes": "個人別の長期メモ・表示名・モデル設定、管理者専用のプログラム更新機能を追加。",
+  "sha256": {
+    "nexus.py": "a20d3cb18d220dfad9820eb30d68812a1af6b9ce858d6d94b3553f53869dab90",
+    "index.html": "d5090e981c93d2529d7e68405ada262f7bb36a2d42edb69906cb6730e59f4d45"
+  }
+}
