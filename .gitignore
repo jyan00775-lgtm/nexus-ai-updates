@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!manifest.json
+!versions/
+!versions/*/
+!versions/*/nexus.py
+!versions/*/index.html
+!bootstrap/
+!bootstrap/update_nexus.py
