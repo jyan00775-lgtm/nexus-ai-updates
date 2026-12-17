@@ -1,8 +1,8 @@
 {
-  "version": "0.10.0",
-  "notes": "回答・ワークからPDF、Excel、Word、CSV、ZIP、HTML、グラフの実ファイル生成。CSV統計と添付検索強化、公開HTTPS資料とWikipedia検索、画像対応Ollama解析、ローカルStable Diffusion画像生成API連携。画像・PDF機能は導入環境に依存。",
+  "version": "0.11.0",
+  "notes": "ワーク成果物自動生成・案件別のファイル保存。コード制作ZIPと元ファイル保全・構文検査、PC性能診断を追加。会社PCでの実行・サイト自動公開は未対応。",
   "sha256": {
-    "nexus.py": "5be497ade32c496b7eb6b3979adb0e3d7269982385d11590deda8e4b68a536cd",
-    "index.html": "ca04326dc25f74bcfcc6db60c79635fedd3797d76dac824d6695c89465446d9a"
+    "nexus.py": "52af5831233a92c428248531d17476224b2744cdcbf60f71983fb6178cd75d04",
+    "index.html": "9fd02ab52203feda49f8a36765c3e74b57c3219e1e97df78a371dce56f0a616d"
   }
 }
